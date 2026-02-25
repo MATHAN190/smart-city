@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "985035546580",
+    "firebase_url": "https://smart-city-5218e-default-rtdb.firebaseio.com",
+    "project_id": "smart-city-5218e",
+    "storage_bucket": "smart-city-5218e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:985035546580:android:40c8926b5c995d24528041",
+        "android_client_info": {
+          "package_name": "com.example.smart_city"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "985035546580-70q9qnkquqsl85vbmoss0kf706if7153.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.smart_city",
+            "certificate_hash": "73da80db54859ca964bee0f3676b7b310ba2e53c"
+          }
+        },
+        {
+          "client_id": "985035546580-4nt0li59t7aa72g3qll99e9ll1f3kp3b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFDo6rcuNv7q9_hXUcxQuhg7Sph8_hkKM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "985035546580-4nt0li59t7aa72g3qll99e9ll1f3kp3b.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
